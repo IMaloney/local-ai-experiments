@@ -1,0 +1,17 @@
+Recorded (UTC): 2026-12-25T18:58:32+00:00
+Mac model: Mac17,14
+Chip: Apple M5 Max
+Unified memory: 36 GiB
+macOS: 27.2.1
+Python: 3.12.16
+MLX: 0.32.4
+MLX default device: Device(gpu, 0)
+
+Packed codes: 32 bytes
+Scale:        2 bytes
+Bias:         2 bytes
+Total:        36 bytes
+Average:      4.5 bits per weight
+Overhead:     12.5% over packed codes
+Scale value:  -4.19921875
+Bias value:   63.0
