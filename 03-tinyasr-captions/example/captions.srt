@@ -1,0 +1,183 @@
+1
+00:00:00,120 --> 00:00:02,470
+How the hell did
+42 and negative 42
+
+2
+00:00:02,600 --> 00:00:04,150
+end up with the
+same 4-bit code?
+
+3
+00:00:04,160 --> 00:00:06,510
+The code tells MLX
+how many steps to take.
+
+4
+00:00:06,720 --> 00:00:09,040
+Its position tells
+MLX which starting
+
+5
+00:00:09,040 --> 00:00:10,510
+point and which
+step size to use.
+
+6
+00:00:10,640 --> 00:00:12,630
+I took the numbers
+0 through 63,
+
+7
+00:00:12,760 --> 00:00:14,470
+put a negative copy
+right next to them,
+
+8
+00:00:14,560 --> 00:00:16,480
+and had MLX
+quantized the entire
+
+9
+00:00:16,480 --> 00:00:18,390
+row in groups of 64.
+
+10
+00:00:18,960 --> 00:00:20,830
+Four bits gives us 16
+
+11
+00:00:20,960 --> 00:00:22,830
+possible codes,
+0 through 15.
+
+12
+00:00:23,040 --> 00:00:25,310
+That's 15 steps
+over a range is 63.
+
+13
+00:00:25,600 --> 00:00:27,870
+Divide 63 by 15,
+
+14
+00:00:28,000 --> 00:00:29,790
+and each step
+is about 4.2.
+
+15
+00:00:30,080 --> 00:00:31,990
+In both groups, MLX
+
+16
+00:00:32,120 --> 00:00:34,510
+starts at the end
+furthest from 0.
+
+17
+00:00:34,800 --> 00:00:36,990
+So, how far
+is 42 from 63?
+
+18
+00:00:37,360 --> 00:00:38,010
+21.
+
+19
+00:00:38,080 --> 00:00:39,720
+And how far
+is negative 42
+
+20
+00:00:39,720 --> 00:00:40,950
+from negative 63?
+
+21
+00:00:41,240 --> 00:00:41,990
+Also 21.
+
+22
+00:00:42,120 --> 00:00:45,110
+21 divided by 4.2,
+that gives us five.
+
+23
+00:00:45,400 --> 00:00:47,630
+So that's why they
+both get the same code.
+
+24
+00:00:47,760 --> 00:00:49,870
+But here's the thing:
+how does MLX
+
+25
+00:00:50,160 --> 00:00:51,590
+know which one
+to give me back?
+
+26
+00:00:51,800 --> 00:00:53,230
+Well, remember those
+four extra bites
+
+27
+00:00:53,280 --> 00:00:54,830
+for my last video,
+which we all watched.
+
+28
+00:00:54,960 --> 00:00:56,040
+Each group
+stores its own
+
+29
+00:00:56,040 --> 00:00:57,350
+starting point
+in step size.
+
+30
+00:00:57,480 --> 00:00:59,870
+So if that 5
+is at index 42,
+
+31
+00:01:00,000 --> 00:01:01,550
+it belongs to
+the first group.
+
+32
+00:01:01,720 --> 00:01:03,390
+If it's at index 106,
+
+33
+00:01:03,520 --> 00:01:04,590
+it belongs
+to the second.
+
+34
+00:01:04,880 --> 00:01:05,880
+In the first group,
+
+35
+00:01:05,880 --> 00:01:07,430
+we're counting
+down from 63.
+
+36
+00:01:07,560 --> 00:01:08,880
+In the second,
+we're counting
+
+37
+00:01:08,880 --> 00:01:10,390
+up from negative 63.
+
+38
+00:01:10,640 --> 00:01:11,630
+Same four bits
+
+39
+00:01:11,760 --> 00:01:13,270
+to completely
+different values.

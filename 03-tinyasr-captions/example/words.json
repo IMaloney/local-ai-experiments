@@ -1,0 +1,1127 @@
+[
+  {
+    "text": "How",
+    "start": 0.12,
+    "end": 0.28
+  },
+  {
+    "text": "the",
+    "start": 0.28,
+    "end": 0.44
+  },
+  {
+    "text": "hell",
+    "start": 0.44,
+    "end": 0.64
+  },
+  {
+    "text": "did",
+    "start": 0.88,
+    "end": 1.04
+  },
+  {
+    "text": "42",
+    "start": 1.04,
+    "end": 1.32
+  },
+  {
+    "text": "and",
+    "start": 1.6,
+    "end": 1.76
+  },
+  {
+    "text": "negative",
+    "start": 1.76,
+    "end": 2.04
+  },
+  {
+    "text": "42",
+    "start": 2.04,
+    "end": 2.32
+  },
+  {
+    "text": "end",
+    "start": 2.6,
+    "end": 2.76
+  },
+  {
+    "text": "up",
+    "start": 2.76,
+    "end": 2.92
+  },
+  {
+    "text": "with",
+    "start": 2.92,
+    "end": 3.04
+  },
+  {
+    "text": "the",
+    "start": 3.04,
+    "end": 3.16
+  },
+  {
+    "text": "same",
+    "start": 3.16,
+    "end": 3.28
+  },
+  {
+    "text": "4-bit",
+    "start": 3.28,
+    "end": 3.72
+  },
+  {
+    "text": "code?",
+    "start": 3.72,
+    "end": 4
+  },
+  {
+    "text": "The",
+    "start": 4.16,
+    "end": 4.32
+  },
+  {
+    "text": "code",
+    "start": 4.32,
+    "end": 4.64
+  },
+  {
+    "text": "tells",
+    "start": 4.64,
+    "end": 4.88
+  },
+  {
+    "text": "MLX",
+    "start": 4.88,
+    "end": 5.24
+  },
+  {
+    "text": "how",
+    "start": 5.44,
+    "end": 5.48
+  },
+  {
+    "text": "many",
+    "start": 5.72,
+    "end": 5.8
+  },
+  {
+    "text": "steps",
+    "start": 5.8,
+    "end": 6.16
+  },
+  {
+    "text": "to",
+    "start": 6.16,
+    "end": 6.32
+  },
+  {
+    "text": "take.",
+    "start": 6.32,
+    "end": 6.36
+  },
+  {
+    "text": "Its",
+    "start": 6.72,
+    "end": 6.96
+  },
+  {
+    "text": "position",
+    "start": 6.96,
+    "end": 7.16
+  },
+  {
+    "text": "tells",
+    "start": 7.44,
+    "end": 7.68
+  },
+  {
+    "text": "MLX",
+    "start": 7.68,
+    "end": 8.16
+  },
+  {
+    "text": "which",
+    "start": 8.4,
+    "end": 8.44
+  },
+  {
+    "text": "starting",
+    "start": 8.72,
+    "end": 9.04
+  },
+  {
+    "text": "point",
+    "start": 9.04,
+    "end": 9.2
+  },
+  {
+    "text": "and",
+    "start": 9.2,
+    "end": 9.36
+  },
+  {
+    "text": "which",
+    "start": 9.36,
+    "end": 9.4
+  },
+  {
+    "text": "step",
+    "start": 9.64,
+    "end": 9.88
+  },
+  {
+    "text": "size",
+    "start": 9.88,
+    "end": 10.16
+  },
+  {
+    "text": "to",
+    "start": 10.16,
+    "end": 10.32
+  },
+  {
+    "text": "use.",
+    "start": 10.32,
+    "end": 10.36
+  },
+  {
+    "text": "I",
+    "start": 10.64,
+    "end": 10.8
+  },
+  {
+    "text": "took",
+    "start": 10.8,
+    "end": 11.12
+  },
+  {
+    "text": "the",
+    "start": 11.12,
+    "end": 11.28
+  },
+  {
+    "text": "numbers",
+    "start": 11.28,
+    "end": 11.56
+  },
+  {
+    "text": "0",
+    "start": 11.56,
+    "end": 11.72
+  },
+  {
+    "text": "through",
+    "start": 12,
+    "end": 12.16
+  },
+  {
+    "text": "63,",
+    "start": 12.16,
+    "end": 12.48
+  },
+  {
+    "text": "put",
+    "start": 12.76,
+    "end": 12.92
+  },
+  {
+    "text": "a",
+    "start": 12.92,
+    "end": 12.96
+  },
+  {
+    "text": "negative",
+    "start": 13.16,
+    "end": 13.44
+  },
+  {
+    "text": "copy",
+    "start": 13.44,
+    "end": 13.76
+  },
+  {
+    "text": "right",
+    "start": 13.76,
+    "end": 13.8
+  },
+  {
+    "text": "next",
+    "start": 14.04,
+    "end": 14.2
+  },
+  {
+    "text": "to",
+    "start": 14.2,
+    "end": 14.28
+  },
+  {
+    "text": "them,",
+    "start": 14.28,
+    "end": 14.32
+  },
+  {
+    "text": "and",
+    "start": 14.56,
+    "end": 14.68
+  },
+  {
+    "text": "had",
+    "start": 14.68,
+    "end": 14.84
+  },
+  {
+    "text": "MLX",
+    "start": 14.84,
+    "end": 15.24
+  },
+  {
+    "text": "quantized",
+    "start": 15.44,
+    "end": 16.04
+  },
+  {
+    "text": "the",
+    "start": 16.04,
+    "end": 16.16
+  },
+  {
+    "text": "entire",
+    "start": 16.16,
+    "end": 16.48
+  },
+  {
+    "text": "row",
+    "start": 16.48,
+    "end": 16.8
+  },
+  {
+    "text": "in",
+    "start": 16.8,
+    "end": 16.96
+  },
+  {
+    "text": "groups",
+    "start": 16.96,
+    "end": 17.4
+  },
+  {
+    "text": "of",
+    "start": 17.4,
+    "end": 17.52
+  },
+  {
+    "text": "64.",
+    "start": 17.52,
+    "end": 18.24
+  },
+  {
+    "text": "Four",
+    "start": 18.96,
+    "end": 19.2
+  },
+  {
+    "text": "bits",
+    "start": 19.2,
+    "end": 19.68
+  },
+  {
+    "text": "gives",
+    "start": 19.68,
+    "end": 20.16
+  },
+  {
+    "text": "us",
+    "start": 20.16,
+    "end": 20.32
+  },
+  {
+    "text": "16",
+    "start": 20.32,
+    "end": 20.68
+  },
+  {
+    "text": "possible",
+    "start": 20.96,
+    "end": 21.4
+  },
+  {
+    "text": "codes,",
+    "start": 21.4,
+    "end": 21.64
+  },
+  {
+    "text": "0",
+    "start": 21.88,
+    "end": 22
+  },
+  {
+    "text": "through",
+    "start": 22.2,
+    "end": 22.36
+  },
+  {
+    "text": "15.",
+    "start": 22.36,
+    "end": 22.68
+  },
+  {
+    "text": "That's",
+    "start": 23.04,
+    "end": 23.28
+  },
+  {
+    "text": "15",
+    "start": 23.28,
+    "end": 23.6
+  },
+  {
+    "text": "steps",
+    "start": 23.6,
+    "end": 24
+  },
+  {
+    "text": "over",
+    "start": 24,
+    "end": 24.16
+  },
+  {
+    "text": "a",
+    "start": 24.16,
+    "end": 24.28
+  },
+  {
+    "text": "range",
+    "start": 24.28,
+    "end": 24.56
+  },
+  {
+    "text": "is",
+    "start": 24.56,
+    "end": 24.68
+  },
+  {
+    "text": "63.",
+    "start": 24.68,
+    "end": 25.16
+  },
+  {
+    "text": "Divide",
+    "start": 25.6,
+    "end": 25.96
+  },
+  {
+    "text": "63",
+    "start": 26.24,
+    "end": 26.76
+  },
+  {
+    "text": "by",
+    "start": 27.2,
+    "end": 27.36
+  },
+  {
+    "text": "15,",
+    "start": 27.36,
+    "end": 27.72
+  },
+  {
+    "text": "and",
+    "start": 28,
+    "end": 28.16
+  },
+  {
+    "text": "each",
+    "start": 28.16,
+    "end": 28.2
+  },
+  {
+    "text": "step",
+    "start": 28.44,
+    "end": 28.72
+  },
+  {
+    "text": "is",
+    "start": 28.72,
+    "end": 28.88
+  },
+  {
+    "text": "about",
+    "start": 28.88,
+    "end": 28.92
+  },
+  {
+    "text": "4.2.",
+    "start": 29.2,
+    "end": 29.64
+  },
+  {
+    "text": "In",
+    "start": 30.08,
+    "end": 30.12
+  },
+  {
+    "text": "both",
+    "start": 30.4,
+    "end": 30.44
+  },
+  {
+    "text": "groups,",
+    "start": 30.72,
+    "end": 31.08
+  },
+  {
+    "text": "MLX",
+    "start": 31.32,
+    "end": 31.84
+  },
+  {
+    "text": "starts",
+    "start": 32.12,
+    "end": 32.6
+  },
+  {
+    "text": "at",
+    "start": 32.6,
+    "end": 32.76
+  },
+  {
+    "text": "the",
+    "start": 32.76,
+    "end": 32.8
+  },
+  {
+    "text": "end",
+    "start": 33.08,
+    "end": 33.12
+  },
+  {
+    "text": "furthest",
+    "start": 33.4,
+    "end": 33.6
+  },
+  {
+    "text": "from",
+    "start": 33.76,
+    "end": 33.88
+  },
+  {
+    "text": "0.",
+    "start": 33.88,
+    "end": 34.36
+  },
+  {
+    "text": "So,",
+    "start": 34.8,
+    "end": 34.84
+  },
+  {
+    "text": "how",
+    "start": 35.12,
+    "end": 35.28
+  },
+  {
+    "text": "far",
+    "start": 35.28,
+    "end": 35.32
+  },
+  {
+    "text": "is",
+    "start": 35.6,
+    "end": 35.72
+  },
+  {
+    "text": "42",
+    "start": 35.72,
+    "end": 36.04
+  },
+  {
+    "text": "from",
+    "start": 36.32,
+    "end": 36.48
+  },
+  {
+    "text": "63?",
+    "start": 36.48,
+    "end": 36.84
+  },
+  {
+    "text": "21.",
+    "start": 37.36,
+    "end": 37.8
+  },
+  {
+    "text": "And",
+    "start": 38.08,
+    "end": 38.12
+  },
+  {
+    "text": "how",
+    "start": 38.4,
+    "end": 38.56
+  },
+  {
+    "text": "far",
+    "start": 38.56,
+    "end": 38.72
+  },
+  {
+    "text": "is",
+    "start": 38.72,
+    "end": 38.88
+  },
+  {
+    "text": "negative",
+    "start": 38.88,
+    "end": 39.16
+  },
+  {
+    "text": "42",
+    "start": 39.16,
+    "end": 39.72
+  },
+  {
+    "text": "from",
+    "start": 39.72,
+    "end": 39.76
+  },
+  {
+    "text": "negative",
+    "start": 40,
+    "end": 40.28
+  },
+  {
+    "text": "63?",
+    "start": 40.28,
+    "end": 40.8
+  },
+  {
+    "text": "Also",
+    "start": 41.24,
+    "end": 41.48
+  },
+  {
+    "text": "21.",
+    "start": 41.48,
+    "end": 41.84
+  },
+  {
+    "text": "21",
+    "start": 42.12,
+    "end": 42.6
+  },
+  {
+    "text": "divided",
+    "start": 42.6,
+    "end": 43.16
+  },
+  {
+    "text": "by",
+    "start": 43.16,
+    "end": 43.28
+  },
+  {
+    "text": "4.2,",
+    "start": 43.28,
+    "end": 43.76
+  },
+  {
+    "text": "that",
+    "start": 44.2,
+    "end": 44.36
+  },
+  {
+    "text": "gives",
+    "start": 44.36,
+    "end": 44.76
+  },
+  {
+    "text": "us",
+    "start": 44.76,
+    "end": 44.92
+  },
+  {
+    "text": "five.",
+    "start": 44.92,
+    "end": 44.96
+  },
+  {
+    "text": "So",
+    "start": 45.4,
+    "end": 45.44
+  },
+  {
+    "text": "that's",
+    "start": 45.72,
+    "end": 46.08
+  },
+  {
+    "text": "why",
+    "start": 46.08,
+    "end": 46.2
+  },
+  {
+    "text": "they",
+    "start": 46.2,
+    "end": 46.36
+  },
+  {
+    "text": "both",
+    "start": 46.36,
+    "end": 46.4
+  },
+  {
+    "text": "get",
+    "start": 46.68,
+    "end": 46.84
+  },
+  {
+    "text": "the",
+    "start": 46.84,
+    "end": 47
+  },
+  {
+    "text": "same",
+    "start": 47,
+    "end": 47.04
+  },
+  {
+    "text": "code.",
+    "start": 47.28,
+    "end": 47.48
+  },
+  {
+    "text": "But",
+    "start": 47.76,
+    "end": 47.92
+  },
+  {
+    "text": "here's",
+    "start": 47.92,
+    "end": 48.44
+  },
+  {
+    "text": "the",
+    "start": 48.44,
+    "end": 48.56
+  },
+  {
+    "text": "thing:",
+    "start": 48.56,
+    "end": 48.6
+  },
+  {
+    "text": "how",
+    "start": 48.88,
+    "end": 48.92
+  },
+  {
+    "text": "does",
+    "start": 49.2,
+    "end": 49.36
+  },
+  {
+    "text": "MLX",
+    "start": 49.36,
+    "end": 49.72
+  },
+  {
+    "text": "know",
+    "start": 50.16,
+    "end": 50.2
+  },
+  {
+    "text": "which",
+    "start": 50.48,
+    "end": 50.64
+  },
+  {
+    "text": "one",
+    "start": 50.64,
+    "end": 50.8
+  },
+  {
+    "text": "to",
+    "start": 50.8,
+    "end": 50.96
+  },
+  {
+    "text": "give",
+    "start": 50.96,
+    "end": 51.12
+  },
+  {
+    "text": "me",
+    "start": 51.12,
+    "end": 51.16
+  },
+  {
+    "text": "back?",
+    "start": 51.4,
+    "end": 51.44
+  },
+  {
+    "text": "Well,",
+    "start": 51.8,
+    "end": 51.84
+  },
+  {
+    "text": "remember",
+    "start": 52.04,
+    "end": 52.08
+  },
+  {
+    "text": "those",
+    "start": 52.36,
+    "end": 52.44
+  },
+  {
+    "text": "four",
+    "start": 52.44,
+    "end": 52.6
+  },
+  {
+    "text": "extra",
+    "start": 52.6,
+    "end": 52.76
+  },
+  {
+    "text": "bites",
+    "start": 52.92,
+    "end": 53.08
+  },
+  {
+    "text": "for",
+    "start": 53.28,
+    "end": 53.36
+  },
+  {
+    "text": "my",
+    "start": 53.36,
+    "end": 53.52
+  },
+  {
+    "text": "last",
+    "start": 53.52,
+    "end": 53.68
+  },
+  {
+    "text": "video,",
+    "start": 53.68,
+    "end": 53.72
+  },
+  {
+    "text": "which",
+    "start": 54,
+    "end": 54.16
+  },
+  {
+    "text": "we",
+    "start": 54.16,
+    "end": 54.32
+  },
+  {
+    "text": "all",
+    "start": 54.32,
+    "end": 54.48
+  },
+  {
+    "text": "watched.",
+    "start": 54.48,
+    "end": 54.68
+  },
+  {
+    "text": "Each",
+    "start": 54.96,
+    "end": 55.08
+  },
+  {
+    "text": "group",
+    "start": 55.08,
+    "end": 55.36
+  },
+  {
+    "text": "stores",
+    "start": 55.36,
+    "end": 55.72
+  },
+  {
+    "text": "its",
+    "start": 55.72,
+    "end": 55.88
+  },
+  {
+    "text": "own",
+    "start": 55.88,
+    "end": 56.04
+  },
+  {
+    "text": "starting",
+    "start": 56.04,
+    "end": 56.4
+  },
+  {
+    "text": "point",
+    "start": 56.4,
+    "end": 56.44
+  },
+  {
+    "text": "in",
+    "start": 56.6,
+    "end": 56.76
+  },
+  {
+    "text": "step",
+    "start": 56.76,
+    "end": 57.04
+  },
+  {
+    "text": "size.",
+    "start": 57.04,
+    "end": 57.2
+  },
+  {
+    "text": "So",
+    "start": 57.48,
+    "end": 57.52
+  },
+  {
+    "text": "if",
+    "start": 57.8,
+    "end": 57.96
+  },
+  {
+    "text": "that",
+    "start": 57.96,
+    "end": 58.12
+  },
+  {
+    "text": "5",
+    "start": 58.12,
+    "end": 58.4
+  },
+  {
+    "text": "is",
+    "start": 58.4,
+    "end": 58.44
+  },
+  {
+    "text": "at",
+    "start": 58.72,
+    "end": 58.88
+  },
+  {
+    "text": "index",
+    "start": 58.88,
+    "end": 59.2
+  },
+  {
+    "text": "42,",
+    "start": 59.2,
+    "end": 59.72
+  },
+  {
+    "text": "it",
+    "start": 60,
+    "end": 60.04
+  },
+  {
+    "text": "belongs",
+    "start": 60.32,
+    "end": 60.68
+  },
+  {
+    "text": "to",
+    "start": 60.68,
+    "end": 60.84
+  },
+  {
+    "text": "the",
+    "start": 60.84,
+    "end": 61
+  },
+  {
+    "text": "first",
+    "start": 61,
+    "end": 61.16
+  },
+  {
+    "text": "group.",
+    "start": 61.16,
+    "end": 61.4
+  },
+  {
+    "text": "If",
+    "start": 61.72,
+    "end": 61.8
+  },
+  {
+    "text": "it's",
+    "start": 61.8,
+    "end": 62.08
+  },
+  {
+    "text": "at",
+    "start": 62.08,
+    "end": 62.2
+  },
+  {
+    "text": "index",
+    "start": 62.2,
+    "end": 62.6
+  },
+  {
+    "text": "106,",
+    "start": 62.6,
+    "end": 63.24
+  },
+  {
+    "text": "it",
+    "start": 63.52,
+    "end": 63.68
+  },
+  {
+    "text": "belongs",
+    "start": 63.68,
+    "end": 64.08
+  },
+  {
+    "text": "to",
+    "start": 64.08,
+    "end": 64.24
+  },
+  {
+    "text": "the",
+    "start": 64.24,
+    "end": 64.4
+  },
+  {
+    "text": "second.",
+    "start": 64.4,
+    "end": 64.44
+  },
+  {
+    "text": "In",
+    "start": 64.88,
+    "end": 64.92
+  },
+  {
+    "text": "the",
+    "start": 65.2,
+    "end": 65.36
+  },
+  {
+    "text": "first",
+    "start": 65.36,
+    "end": 65.52
+  },
+  {
+    "text": "group,",
+    "start": 65.52,
+    "end": 65.88
+  },
+  {
+    "text": "we're",
+    "start": 65.88,
+    "end": 66.12
+  },
+  {
+    "text": "counting",
+    "start": 66.12,
+    "end": 66.44
+  },
+  {
+    "text": "down",
+    "start": 66.44,
+    "end": 66.6
+  },
+  {
+    "text": "from",
+    "start": 66.6,
+    "end": 66.76
+  },
+  {
+    "text": "63.",
+    "start": 66.76,
+    "end": 67.28
+  },
+  {
+    "text": "In",
+    "start": 67.56,
+    "end": 67.72
+  },
+  {
+    "text": "the",
+    "start": 67.72,
+    "end": 67.88
+  },
+  {
+    "text": "second,",
+    "start": 67.88,
+    "end": 67.92
+  },
+  {
+    "text": "we're",
+    "start": 68.32,
+    "end": 68.6
+  },
+  {
+    "text": "counting",
+    "start": 68.6,
+    "end": 68.88
+  },
+  {
+    "text": "up",
+    "start": 68.88,
+    "end": 68.92
+  },
+  {
+    "text": "from",
+    "start": 69.2,
+    "end": 69.36
+  },
+  {
+    "text": "negative",
+    "start": 69.36,
+    "end": 69.76
+  },
+  {
+    "text": "63.",
+    "start": 69.76,
+    "end": 70.24
+  },
+  {
+    "text": "Same",
+    "start": 70.64,
+    "end": 70.8
+  },
+  {
+    "text": "four",
+    "start": 70.96,
+    "end": 71
+  },
+  {
+    "text": "bits",
+    "start": 71.28,
+    "end": 71.48
+  },
+  {
+    "text": "to",
+    "start": 71.76,
+    "end": 71.8
+  },
+  {
+    "text": "completely",
+    "start": 72.08,
+    "end": 72.72
+  },
+  {
+    "text": "different",
+    "start": 72.72,
+    "end": 72.76
+  },
+  {
+    "text": "values.",
+    "start": 73.04,
+    "end": 73.12
+  }
+]

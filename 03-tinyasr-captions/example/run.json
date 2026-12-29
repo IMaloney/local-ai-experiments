@@ -1,0 +1,12 @@
+{
+  "revision": "8bdecc4d2bdd3eb53f3c7961372f8b102ea86dd0",
+  "pack": "en-ru-uk.tzf.gz",
+  "download_bytes": 33400935,
+  "audio_sha256": "ebcf7cdc1facc2cc77817e52d3c8738b134802be14e15a0c654a3b1b11e2db50",
+  "seconds": 73.437,
+  "language": "en",
+  "beam": 1,
+  "node": "v26.13.1",
+  "platform": "darwin",
+  "arch": "arm64"
+}
