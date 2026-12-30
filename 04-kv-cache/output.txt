@@ -1,0 +1,15 @@
+1 sequence | 32,768 cached tokens | 16 bits per element | K + V only
+
+Qwen3-8B
+  36 layers x 8 KV heads = 288 pairs/token
+  2 vectors x 128 elements x 2 bytes = 512 bytes/pair
+  147,456 bytes/token (144 KiB)
+  4,831,838,208 bytes = 4.83 GB (4.5 GiB)
+
+Qwen3-30B-A3B
+  48 layers x 4 KV heads = 192 pairs/token
+  2 vectors x 128 elements x 2 bytes = 512 bytes/pair
+  98,304 bytes/token (96 KiB)
+  3,221,225,472 bytes = 3.22 GB (3 GiB)
+
+Qwen3-8B has a 50% larger KV cache (1,610,612,736 extra bytes).
